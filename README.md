@@ -204,3 +204,4 @@ docs/           architecture.md · db-schema.md · ai-disclosure.md
 See **[docs/ai-disclosure.md](docs/ai-disclosure.md)** for AI prompts used and disclosure of
 AI-assisted development.
 # doc-intelligence
+# doc-intelligence
