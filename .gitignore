@@ -7,3 +7,5 @@ __pycache__/
 backend/uploads/
 *.db
 *.sqlite
+
+CLAUDE.md
