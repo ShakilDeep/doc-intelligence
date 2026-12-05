@@ -1,0 +1,32 @@
+# Dev orchestration: FastAPI backend + Vite frontend.
+# Secrets come from the repo-root .env (copy from .env.example first).
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # Keep the SQLite file in its own volume dir, not over /app (which holds the code).
+      - DATABASE_URL=sqlite:////app/data/docintel.db
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - backend_db:/app/data
+
+  frontend:
+    image: node:20-slim
+    working_dir: /app
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_TARGET=http://backend:8000
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    depends_on:
+      - backend
+
+volumes:
+  backend_db:

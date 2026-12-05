@@ -1,0 +1,13 @@
+INVOICE,,,
+Invoice Number,INV-3001,,
+Invoice Date,2024-03-15,,
+Supplier,Globex Corp,,
+Customer,Wayne Enterprises,,
+,,,
+Description,Quantity,Unit Price,Amount
+Widget A,3,10.0,30.0
+Widget B,2,15.0,30.0
+Subtotal,,,60.0
+Tax,,,6.0
+Total,,,66.0
+Currency,USD,,

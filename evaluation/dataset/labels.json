@@ -1,0 +1,62 @@
+{
+  "inv_pdf_1.pdf": {
+    "invoice_number": "INV-1001",
+    "invoice_date": "2024-01-15",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Globex Corporation",
+    "subtotal": 1200.0,
+    "tax": 240.0,
+    "total": 1440.0,
+    "currency": "USD"
+  },
+  "inv_pdf_2.pdf": {
+    "invoice_number": "INV-1002",
+    "invoice_date": "2024-02-03",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Initech LLC",
+    "subtotal": 950.0,
+    "tax": 190.0,
+    "total": 1140.0,
+    "currency": "GBP"
+  },
+  "inv_pdf_3.pdf": {
+    "invoice_number": "INV-1003",
+    "invoice_date": "2024-02-20",
+    "supplier_name": "Umbrella Logistics",
+    "customer_name": "Stark Industries",
+    "subtotal": 575.0,
+    "tax": 115.0,
+    "total": 690.0,
+    "currency": "EUR"
+  },
+  "inv_csv_1.csv": {
+    "invoice_number": "INV-3001",
+    "invoice_date": "2024-03-15",
+    "supplier_name": "Globex Corp",
+    "customer_name": "Wayne Enterprises",
+    "subtotal": 60.0,
+    "tax": 6.0,
+    "total": 66.0,
+    "currency": "USD"
+  },
+  "inv_xlsx_1.xlsx": {
+    "invoice_number": "INV-4001",
+    "invoice_date": "2024-04-10",
+    "supplier_name": "Soylent Foods",
+    "customer_name": "Hooli Inc",
+    "subtotal": 800.0,
+    "tax": 160.0,
+    "total": 960.0,
+    "currency": "USD"
+  },
+  "inv_img_1.png": {
+    "invoice_number": "INV-5001",
+    "invoice_date": "2024-05-05",
+    "supplier_name": "Cyberdyne Systems",
+    "customer_name": "Oscorp",
+    "subtotal": 240.0,
+    "tax": 24.0,
+    "total": 264.0,
+    "currency": "USD"
+  }
+}

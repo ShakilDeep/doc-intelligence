@@ -1,0 +1,27 @@
+# Web API
+fastapi==0.165.1
+uvicorn==0.55.0
+python-multipart==0.0.34
+
+# Config
+python-dotenv==1.2.4
+
+# Data model and storage
+pydantic==2.14.4
+sqlalchemy==2.1.9
+
+# Document processing
+pymupdf==2.2
+pytesseract==0.3.13          # local OCR fallback (needs the tesseract-ocr system binary)
+pillow==13.0.0
+pandas==3.1.2
+openpyxl==3.1.5
+xlrd==2.0.2
+
+# LLM extraction / OCR
+groq==1.7.0
+
+# Semantic search (local embeddings)
+fastembed==0.9.1
+onnxruntime==1.32.0
+numpy==2.5.5
